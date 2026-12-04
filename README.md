@@ -14,7 +14,7 @@ O projeto é desenvolvido como trabalho final da disciplina **Desenvolvimento We
 
 | Integrante | GitHub | Responsabilidades |
 |---|---|---|
-| Mário Gabriel | [Adicionar usuário] | Planejamento, HTML, CSS, JavaScript, documentação, testes e integração do projeto. |
+| Mário Gabriel | gabriel-msv| Planejamento, HTML, CSS, JavaScript, documentação, testes e integração do projeto. |
 
 ## Tecnologias utilizadas
 
