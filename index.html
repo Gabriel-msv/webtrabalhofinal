@@ -3,43 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CINEMAR — cinema escolar do IFCE. Conheça filmes produzidos por estudantes e escolha seus assentos.">
+  <meta name="description" content="CINEMAR — conheça filmes produzidos por estudantes do IFCE e retire seu ingresso gratuito.">
   <title>CINEMAR | Cinema escolar do IFCE</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="CINEMAR, início">CINEMAR<span>.</span></a>
+    <a class="brand" href="#inicio" aria-label="CINEMAR, início">cinemar<span>.</span></a>
     <nav aria-label="Navegação principal">
       <a href="#filmes">Filmes</a>
       <a href="#ingressos">Ingressos</a>
-      <a href="#sobre">Sobre</a>
+      <a href="#sobre">O projeto</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="inicio">
       <div class="hero-content">
-        <p class="eyebrow">CINEMA ESCOLAR • IFCE</p>
-        <h1>Histórias feitas<br>por estudantes.</h1>
-        <p>Conheça as produções audiovisuais dos alunos e escolha seu lugar para a próxima sessão.</p>
-        <a class="button button-primary" href="#filmes">Explorar filmes</a>
+        <p class="eyebrow">IFCE · CAMPUS MARANGUAPE</p>
+        <h1>O cinema começa<br>com uma boa história.</h1>
+        <p>Filmes feitos por estudantes, exibidos aqui na escola. Escolha uma sessão e reserve seu lugar gratuitamente.</p>
+        <a class="button button-primary" href="#filmes">Ver filmes</a>
       </div>
-      <div class="hero-mark" aria-hidden="true">C<span>+</span></div>
+      <div class="hero-side" aria-label="Informações do cinema">
+        <span>SESSÕES NA ESCOLA</span>
+        <strong>Entrada<br>gratuita</strong>
+        <small>Escolha seu assento online.</small>
+      </div>
     </section>
 
     <section class="section" id="filmes">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">PRODUÇÃO ESTUDANTIL</p>
-          <h2>Filmes em destaque</h2>
+          <p class="eyebrow">NA PROGRAMAÇÃO</p>
+          <h2>Escolha o que assistir</h2>
         </div>
-        <p class="section-note">Produções realizadas por estudantes do IFCE.</p>
+        <p class="section-note">Produções audiovisuais de estudantes.</p>
       </div>
       <div class="movie-grid" id="movie-list">
         <article class="movie-card">
-          <div class="movie-poster poster-one" aria-hidden="true"><span>FILME 01</span></div>
+          <div class="movie-number">CURTA-METRAGEM · 01</div>
           <div class="movie-info">
             <h3>Entre caminhos</h3>
             <p>Uma história sobre escolhas e novas possibilidades.</p>
@@ -47,7 +51,7 @@
           </div>
         </article>
         <article class="movie-card">
-          <div class="movie-poster poster-two" aria-hidden="true"><span>FILME 02</span></div>
+          <div class="movie-number">CURTA-METRAGEM · 02</div>
           <div class="movie-info">
             <h3>Frequência</h3>
             <p>Uma produção sobre encontros, rotina e descobertas.</p>
@@ -55,7 +59,7 @@
           </div>
         </article>
         <article class="movie-card">
-          <div class="movie-poster poster-three" aria-hidden="true"><span>FILME 03</span></div>
+          <div class="movie-number">CURTA-METRAGEM · 03</div>
           <div class="movie-info">
             <h3>Depois do sinal</h3>
             <p>O que acontece quando as aulas terminam?</p>
@@ -63,16 +67,16 @@
           </div>
         </article>
       </div>
-      <p class="demo-note">Os títulos e as sinopses acima são exemplos demonstrativos e podem ser substituídos pelas produções reais dos alunos.</p>
+      <p class="demo-note">Os filmes e horários são dados de demonstração e podem ser atualizados pela escola.</p>
     </section>
 
     <section class="section booking-section" id="ingressos">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">ESCOLHA SEU LUGAR</p>
-          <h2>Retire seu ingresso</h2>
+          <p class="eyebrow">INGRESSOS</p>
+          <h2>Escolha seu lugar</h2>
         </div>
-        <span class="free-badge">ENTRADA GRATUITA</span>
+        <span class="free-badge">GRATUITO</span>
       </div>
 
       <div class="selection-controls">
@@ -83,52 +87,57 @@
             <option value="depois-do-sinal">Depois do sinal</option>
           </select>
         </label>
-        <label for="session-select">Sessão
+        <label for="session-select">Horário
           <select id="session-select">
-            <option value="manha">10h — Sessão da manhã</option>
-            <option value="tarde">14h — Sessão da tarde</option>
-            <option value="noite">18h — Sessão da noite</option>
+            <option value="manha">10h · Manhã</option>
+            <option value="tarde">14h · Tarde</option>
+            <option value="noite">18h · Noite</option>
           </select>
         </label>
       </div>
 
-      <div class="seat-layout">
-        <div class="screen">TELA</div>
-        <p class="screen-caption">VISÃO DA SALA</p>
-        <div class="seat-grid" id="seat-grid" aria-label="Mapa de assentos"></div>
-        <div class="seat-legend" aria-label="Legenda dos assentos">
-          <span><i class="legend-seat available"></i> Disponível</span>
-          <span><i class="legend-seat selected"></i> Selecionado</span>
-          <span><i class="legend-seat occupied"></i> Ocupado</span>
+      <div class="booking-content">
+        <div class="seat-layout">
+          <div class="screen">TELA</div>
+          <p class="screen-caption">FRENTE DA SALA</p>
+          <div class="seat-scroll">
+            <div class="seat-grid" id="seat-grid" aria-label="Mapa de assentos"></div>
+          </div>
+          <div class="seat-legend" aria-label="Legenda dos assentos">
+            <span><i class="legend-seat available"></i> Livre</span>
+            <span><i class="legend-seat selected"></i> Selecionado</span>
+            <span><i class="legend-seat occupied"></i> Ocupado</span>
+          </div>
+          <p class="seat-count">6 fileiras · 12 lugares por fileira</p>
         </div>
-        <p class="seat-count">6 fileiras • 12 assentos por fileira • 72 lugares</p>
-      </div>
 
-      <aside class="booking-summary" aria-live="polite">
-        <div>
-          <p class="eyebrow">SEU PEDIDO</p>
-          <h3>Resumo do ingresso</h3>
-          <p id="selected-seats">Nenhum assento selecionado.</p>
-        </div>
-        <div class="summary-total">
-          <span id="ticket-count">0 ingressos</span>
-          <strong>Gratuito</strong>
-        </div>
-        <button class="button button-primary" id="confirm-button" type="button" disabled>Confirmar retirada</button>
-        <p class="summary-message" id="booking-message" role="status"></p>
-      </aside>
+        <aside class="booking-summary" aria-live="polite">
+          <div>
+            <p class="eyebrow">SUA ESCOLHA</p>
+            <h3>Resumo</h3>
+            <p id="selected-seats">Nenhum assento selecionado.</p>
+          </div>
+          <div class="summary-total">
+            <span id="ticket-count">0 ingressos</span>
+            <strong>R$ 0,00</strong>
+          </div>
+          <button class="button button-primary" id="confirm-button" type="button" disabled>Confirmar retirada</button>
+          <p class="summary-message" id="booking-message" role="status"></p>
+        </aside>
+      </div>
+      <p class="booking-help">Toque em um assento para selecionar. Você pode escolher mais de um lugar.</p>
     </section>
 
     <section class="about-section" id="sobre">
-      <p class="eyebrow">SOBRE O PROJETO</p>
-      <h2>O cinema também é feito aqui.</h2>
+      <p class="eyebrow">SOBRE</p>
+      <h2>Feito na escola, para a escola.</h2>
       <p>O CINEMAR é um projeto acadêmico que simula a organização de sessões e a retirada gratuita de ingressos para filmes produzidos por estudantes do IFCE — Campus Maranguape.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="#inicio">CINEMAR<span>.</span></a>
-    <p>Projeto acadêmico • IFCE — Campus Maranguape • 2026</p>
+    <a class="brand" href="#inicio">cinemar<span>.</span></a>
+    <p>Projeto acadêmico · IFCE — Campus Maranguape · 2026</p>
   </footer>
 </body>
 </html>
