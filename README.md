@@ -45,7 +45,7 @@ CINEMAR/
 ├── script.js
 └── docs/
     ├── DRI.md
-    ├── wireframe.png
+    ├── wireframe.svg
     ├── planejamento-js.md
     └── relatorio-testes.md
 ```
@@ -59,7 +59,7 @@ CINEMAR/
 
 ## Publicação
 
-**GitHub Pages:** a configurar.
+**GitHub Pages:** publicação automática pelo GitHub Actions após alterações na branch `main`.
 
 ## Informações acadêmicas
 
