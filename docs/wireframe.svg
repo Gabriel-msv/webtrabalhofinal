@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+<title id="title">Wireframe do CINEMAR</title><desc id="desc">Esboço estrutural da página do CINEMAR com cabeçalho, apresentação, catálogo de filmes, seleção de sessão, mapa de 72 assentos e resumo.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#242321}.muted{fill:#77736d}.line{stroke:#dedbd5;stroke-width:2}.panel{fill:#fff;stroke:#dedbd5;stroke-width:2}.soft{fill:#f0eee9}.accent{fill:#a83e32}.seat{fill:#edf3ee;stroke:#9eb5a3;stroke-width:1.5}.taken{fill:#d8d6d1;stroke:#c6c3bd}.picked{fill:#a83e32;stroke:#873126}.small{font-size:16px}.label{font-size:18px;font-weight:bold}.heading{font-size:27px;font-weight:bold}
+</style></defs>
+<rect width="1440" height="1080" fill="#fbfaf8"/>
+<rect x="30" y="24" width="1380" height="72" rx="8" fill="#242321"/>
+<text x="65" y="69" font-size="30" font-weight="bold" fill="#fff">CINEMAR</text><text x="1110" y="67" font-size="18" fill="#fff">Início　 Filmes　 Sessões</text>
+<rect x="30" y="96" width="1380" height="190" class="soft"/>
+<text x="78" y="164" class="muted small" letter-spacing="3">CINEMA ESCOLAR · IFCE</text><text x="78" y="218" font-size="54" font-weight="bold">O cinema feito por alunos.</text><text x="80" y="254" font-size="20" class="muted">Conheça as produções e escolha seu lugar.</text>
+<rect x="78" y="302" width="1284" height="1" class="line"/>
+<text x="78" y="350" class="heading">Filmes em cartaz</text>
+<g>
+<rect x="78" y="376" width="398" height="150" rx="7" class="panel"/><text x="102" y="414" class="muted small">FILME 01</text><text x="102" y="455" font-size="25" font-weight="bold">Entre Códigos</text><text x="102" y="489" class="muted small">Sinopse breve e duração</text><text x="102" y="515" class="accent small">Ver detalhes →</text>
+<rect x="521" y="376" width="398" height="150" rx="7" class="panel"/><text x="545" y="414" class="muted small">FILME 02</text><text x="545" y="455" font-size="25" font-weight="bold">A Última Ideia</text><text x="545" y="489" class="muted small">Sinopse breve e duração</text><text x="545" y="515" class="accent small">Ver detalhes →</text>
+<rect x="964" y="376" width="398" height="150" rx="7" class="panel"/><text x="988" y="414" class="muted small">FILME 03</text><text x="988" y="455" font-size="25" font-weight="bold">Conexões</text><text x="988" y="489" class="muted small">Sinopse breve e duração</text><text x="988" y="515" class="accent small">Ver detalhes →</text>
+</g>
+<rect x="55" y="558" width="1330" height="458" rx="8" class="soft"/>
+<text x="82" y="603" class="heading">Escolha sua sessão</text><text x="82" y="642" class="label">Filme</text><rect x="82" y="658" width="330" height="48" rx="5" class="panel"/><text x="100" y="689" class="small">Selecione um filme　⌄</text><text x="440" y="642" class="label">Horário</text><rect x="440" y="658" width="270" height="48" rx="5" class="panel"/><text x="458" y="689" class="small">Selecione uma sessão　⌄</text>
+<rect x="82" y="733" width="850" height="244" rx="7" class="panel"/>
+<text x="507" y="762" text-anchor="middle" class="muted small" letter-spacing="2">TELA</text><path d="M180 774 H835" stroke="#c9c4bb" stroke-width="5"/>
+<g id="seats"></g>
+<rect x="970" y="733" width="380" height="244" rx="7" class="panel"/><text x="1000" y="777" class="heading">Resumo</text><text x="1000" y="817" class="small muted">Filme e sessão escolhidos</text><text x="1000" y="860" class="label">Assentos: —</text><path d="M1000 883 H1320" class="line"/><text x="1000" y="918" class="small">Total: ingressos gratuitos</text><rect x="1000" y="937" width="320" height="1" class="line"/>
+<text x="720" y="1050" text-anchor="middle" class="muted small">Wireframe estrutural · CINEMAR · IFCE</text>
+<script><![CDATA[
+const ns='http://www.w3.org/2000/svg';const g=document.getElementById('seats');
+for(let r=0;r<6;r++){const y=802+r*27;const letter=String.fromCharCode(65+r);const label=document.createElementNS(ns,'text');label.setAttribute('x','116');label.setAttribute('y',y+14);label.setAttribute('class','small');label.textContent=letter;g.appendChild(label);
+for(let c=0;c<12;c++){const x=165+c*53+(c>=6?20:0);const rect=document.createElementNS(ns,'rect');rect.setAttribute('x',x);rect.setAttribute('y',y);rect.setAttribute('width','35');rect.setAttribute('height','19');rect.setAttribute('rx','4');rect.setAttribute('class',r===2&&[2,3,8].includes(c)?'taken seat':r===3&&[5,6].includes(c)?'picked seat':'seat');g.appendChild(rect);}}
+]]></script>
+</svg>
