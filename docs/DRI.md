@@ -8,16 +8,16 @@
 | Instituição | Instituto Federal do Ceará (IFCE) |
 | Tipo de aplicação | Aplicação web |
 | Data de criação | 06/12/2026 |
-| Última atualização | 06/12/2026 |
+| Última atualização | 14/12/2026 |
 | Desenvolvedor | Mário Gabriel |
 | Responsável | Desenvolvimento completo do projeto |
 | Tecnologias | HTML5, CSS3 e JavaScript |
 
 ## 2. Descrição do projeto
 
-O CINEMAR é uma aplicação web desenvolvida para simular a compra de ingressos para exibições de filmes produzidos pelos próprios alunos do Instituto Federal do Ceará (IFCE). A plataforma tem como proposta reunir essas produções audiovisuais em um ambiente digital, permitindo que o público conheça os filmes disponíveis e consulte suas informações.
+O CINEMAR é uma aplicação web desenvolvida para simular a retirada gratuita de ingressos para exibições de filmes produzidos pelos próprios alunos do Instituto Federal do Ceará (IFCE). A plataforma tem como proposta reunir essas produções audiovisuais em um ambiente digital, permitindo que o público conheça os filmes disponíveis e consulte suas informações.
 
-A aplicação contará com um sistema interativo de seleção de assentos, identificação de lugares ocupados e disponíveis e confirmação simulada da retirada de ingressos gratuitos. O sistema será destinado a uma única instituição e utilizará uma sala com capacidade para 72 pessoas.
+A aplicação conta com um sistema interativo de seleção de assentos, identificação de lugares ocupados e disponíveis e confirmação simulada da retirada de ingressos gratuitos. O sistema será destinado a uma única instituição e utilizará uma sala com capacidade para 72 pessoas.
 
 ## 3. Requisitos funcionais
 
@@ -102,3 +102,4 @@ A aplicação será executada diretamente no navegador, sem necessidade de servi
 | 06/12/2026 | Definição do nome CINEMAR e da instituição IFCE. |
 | 06/12/2026 | Definição de uma sala com 6 fileiras e 12 assentos por fileira. |
 | 06/12/2026 | Definição de ingressos gratuitos. |
+| 14/12/2026 | Atualização do documento para refletir a implementação e o escopo de simulação. |
