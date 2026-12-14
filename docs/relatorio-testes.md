@@ -63,4 +63,4 @@ A aplicação não utiliza persistência: os assentos confirmados são mantidos 
 **Instituição:** IFCE — Campus Maranguape  
 **Disciplina:** Desenvolvimento Web I  
 **Responsável:** Mário Gabriel  
-**Data do relatório:** 12/12/2026
+**Data da última revisão:** 14/12/2026
