@@ -47,7 +47,8 @@ CINEMAR/
     ├── DRI.md
     ├── wireframe.svg
     ├── planejamento-js.md
-    └── relatorio-testes.md
+    ├── relatorio-testes.md
+    └── revisao-final.md
 ```
 
 ## Executar localmente
