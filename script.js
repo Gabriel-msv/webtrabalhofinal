@@ -13,7 +13,7 @@ const selectedSeats = new Set();
 
 // Ocupações de demonstração, separadas por filme e sessão.
 const occupiedSeatsBySession = {
-  "entre-caminhos": {
+  "todo-mundo-odeia-john": {
     manha: ["A3", "A4", "C9", "E6"],
     tarde: ["B2", "B3", "D8"],
     noite: ["A1", "F10", "F11"]
@@ -23,7 +23,7 @@ const occupiedSeatsBySession = {
     tarde: ["B7", "D2", "E9"],
     noite: ["A10", "B10", "F3"]
   },
-  "depois-do-sinal": {
+  "cena-oculta": {
     manha: ["B4", "D4", "E4"],
     tarde: ["A8", "C8", "F8"],
     noite: ["A2", "C2", "E2"]
