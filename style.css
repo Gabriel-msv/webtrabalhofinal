@@ -67,7 +67,8 @@ button { cursor: pointer; }
 .section-heading h2, .about-section h2 { margin: 0; font-size: clamp(1.8rem, 3.5vw, 2.6rem); letter-spacing: -.055em; }
 .section-note, .demo-note { color: var(--muted); font-size: .88rem; }
 .movie-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.movie-card { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+.movie-card { overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+.movie-poster { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 35%; background: #e8e4de; }
 .movie-number { padding: 16px 18px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .67rem; font-weight: 700; letter-spacing: .08em; }
 .movie-info { padding: 18px; }
 .movie-info h3 { margin: 0 0 8px; font-size: 1.18rem; letter-spacing: -.025em; }
