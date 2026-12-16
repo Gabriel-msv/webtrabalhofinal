@@ -18,7 +18,7 @@ const occupiedSeatsBySession = {
     tarde: ["B2", "B3", "D8"],
     noite: ["A1", "F10", "F11"]
   },
-  frequencia: {
+  "antes-que-esfrie": {
     manha: ["A5", "C4", "C5"],
     tarde: ["B7", "D2", "E9"],
     noite: ["A10", "B10", "F3"]
